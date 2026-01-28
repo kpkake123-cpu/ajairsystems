@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJ Air Systems | AC Repair & HVAC Services</title>
+  <meta name="description" content="AJ Air Systems provides fast, honest, and reliable air conditioning and HVAC repair, installation, and maintenance." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --bg-alt: #ffffff;
+      --primary: #0f172a;
+      --primary-soft: #111827;
+      --accent: #22c55e;
+      --accent-dark: #15803d;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --radius-lg: 18px;
+      --shadow-soft: 0 12px 28px rgba(0, 0, 0, 0.06);
+      --max-width: 1100px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, #1e293b 0, #020617 40%, #020617 60%, #020617 100%);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Layout wrappers */
+    .page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 23, 42, 0.96) 0%,
+    rgba(15, 23, 42, 0.96) 340px,
+    var(--bg) 340px,
+    var(--bg) 100%
+  );
+}
+
+    main {
+      flex: 1;
+    }
+
+    .section {
+      padding: 3rem 1.25rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    @media (min-width: 900px) {
+      .section {
+        padding: 4rem 1.5rem;
+      }
+    }
+
+    /* Top bar / nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.85));
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: #e5e7eb;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #4ade80, #16a34a 40%, #0f172a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: #ecfdf5;
+      box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.25), 0 10px 25px rgba(15, 23, 42, 0.7);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .topbar-text {
+      font-size: 0.8rem;
+      text-align: right;
+      line-height: 1.2;
+      color: #cbd5f5;
+    }
+
+    .phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #e5e7eb;
+      box-shadow: 0 6px 15px rgba(15, 23, 42, 0.6);
+    }
+
+    .phone-link span {
+      font-size: 0.9rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.28rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #a5f3fc;
+      background: radial-gradient(circle at 0 0, rgba(59, 130, 246, 0.4), transparent);
+    }
+
+    /* Hero */
+    header.hero {
+  	background: #0f172a;
+  	padding: 2.8rem 1.25rem 3.5rem;
+  	max-width: var(--max-width);
+  	margin: 0 auto;
+  	color: white;
+  	display: grid;
+  	grid-template-columns: minmax(0, 1.3fr);
+  	gap: 2.5rem;
+    }
+
+
+    @media (min-width: 900px) {
+      header.hero {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.1fr);
+        align-items: center;
+        padding: 3.5rem 1.5rem 4rem;
+      }
+    }
+
+    .hero-left {
+      position: relative;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: #cbd5f5;
+      background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.35), transparent 45%);
+    }
+
+    .hero-kicker-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.35);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 3.2vw + 1rem, 3.25rem);
+      margin: 1rem 0 0.6rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero h1 span {
+      color: #4ade80;
+    }
+
+    .hero p.sub {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #e5e7eb;
+      max-width: 32rem;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.4rem;
+      font-size: 0.8rem;
+    }
+
+    .hero-highlight {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: #cbd5f5;
+    }
+
+    .hero-highlight-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(52, 211, 153, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: #bbf7d0;
+      background: radial-gradient(circle at top, rgba(22, 163, 74, 0.7), rgba(15, 23, 42, 0.85));
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease, filter 0.14s ease;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.65);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #4ade80);
+      color: #022c22;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.03);
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(22, 101, 52, 0.6);
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.6);
+      color: #e5e7eb;
+      border: 1px solid rgba(148, 163, 184, 0.9);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.7);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(15, 23, 42, 0.85);
+      transform: translateY(-1px);
+    }
+
+    .hero-note {
+      font-size: 0.78rem;
+      color: #9ca3af;
+    }
+
+    .hero-right {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .hero-right {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+      }
+
+      .hero-panel {
+        background: radial-gradient(circle at top, rgba(56, 189, 248, 0.25), rgba(15, 23, 42, 0.96));
+        border-radius: 24px;
+        padding: 1.6rem 1.6rem 1.4rem;
+        box-shadow: 0 22px 60px rgba(15, 23, 42, 0.9);
+        border: 1px solid rgba(148, 163, 184, 0.8);
+        color: #e5e7eb;
+        width: 100%;
+        max-width: 370px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-panel::before {
+        content: "";
+        position: absolute;
+        inset: -40%;
+        opacity: 0.15;
+        background: radial-gradient(circle at 0 0, #22c55e, transparent 55%), radial-gradient(circle at 90% 0, #38bdf8, transparent 55%);
+        pointer-events: none;
+      }
+
+      .hero-panel-header {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero-panel-title {
+        font-size: 1.05rem;
+        font-weight: 600;
+      }
+
+      .hero-panel-sub {
+        font-size: 0.8rem;
+        color: #d1d5db;
+      }
+
+      .hero-panel-stats {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+        font-size: 0.75rem;
+      }
+
+      .hero-panel-stat {
+        padding: 0.75rem 0.6rem;
+        border-radius: 14px;
+        background: rgba(15, 23, 42, 0.9);
+        border: 1px solid rgba(55, 65, 81, 0.9);
+      }
+
+      .hero-panel-stat strong {
+        display: block;
+        font-size: 1rem;
+      }
+
+      .hero-panel-foot {
+        position: relative;
+        z-index: 1;
+        font-size: 0.75rem;
+        padding: 0.7rem 0.8rem;
+        border-radius: 14px;
+        border: 1px solid rgba(34, 197, 94, 0.8);
+        background: rgba(15, 23, 42, 0.96);
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+      }
+
+      .hero-panel-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #22c55e;
+        box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.4);
+      }
+    }
+
+    /* Generic grid & card styling */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      padding: 1.75rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(34, 197, 94, 0.12), transparent 52%);
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      pointer-events: none;
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.4rem;
+      font-size: 1.05rem;
+    }
+
+    .card p {
+      margin: 0.2rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Section headings */
+    .section-header {
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .section-kicker {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      margin: 0;
+    }
+
+    .section-sub {
+      margin: 0.5rem auto 0;
+      max-width: 34rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    /* Services */
+    #services .card-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      background: rgba(34, 197, 94, 0.1);
+    }
+
+    /* Why choose */
+    #why .card {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    #why .check {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 197, 94, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      color: var(--accent-dark);
+      background: #ecfdf5;
+    }
+
+    /* Testimonials */
+    #testimonials .card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .stars {
+      color: #fbbf24;
+      font-size: 0.9rem;
+    }
+
+    .quote {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .customer {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .customer span {
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* Service areas + FAQ layout */
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr);
+      gap: 1.8rem;
+    }
+
+    @media (min-width: 900px) {
+      .two-column {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+      }
+    }
+
+    .areas-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.6rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .areas-list li {
+      font-size: 0.8rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      background: #edf7f1;
+      color: #14532d;
+    }
+
+    .faq-item + .faq-item {
+      margin-top: 1rem;
+    }
+
+    .faq-q {
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .faq-a {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Contact / CTA */
+    #contact {
+      margin-top: 1rem;
+      margin-bottom: 0;
+    }
+
+    .cta-wrap {
+      background: var(--accent);
+      color: #022c22;
+      padding: 3rem 1.25rem;
+    }
+
+    .cta-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .cta-inner {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+      }
+    }
+
+    .cta-header h2 {
+      margin-top: 0;
+      font-size: 1.7rem;
+    }
+
+    .cta-header p {
+      margin: 0.4rem 0 1rem;
+      font-size: 0.95rem;
+    }
+
+    .cta-details {
+      font-size: 0.85rem;
+    }
+
+    .cta-details div {
+      margin-top: 0.5rem;
+    }
+
+    .cta-detail-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+    }
+
+    .cta-detail-value {
+      font-weight: 600;
+    }
+
+    form {
+      background: rgba(250, 250, 250, 0.9);
+      padding: 1.6rem;
+      border-radius: 20px;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.2);
+    }
+
+    form .field-group {
+      margin-bottom: 0.9rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: #374151;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid var(--accent-dark);
+      outline-offset: 1px;
+      border-color: var(--accent-dark);
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button[type="submit"] {
+      margin-top: 0.5rem;
+      padding: 0.75rem 1.4rem;
+      border: none;
+      background: var(--primary);
+      color: white;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.5);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+    }
+
+    button[type="submit"]:hover {
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.65);
+    }
+
+    .form-note {
+      font-size: 0.75rem;
+      color: #4b5563;
+      margin-top: 0.4rem;
+    }
+
+    .form-success {
+      display: none;
+      margin-top: 0.75rem;
+      padding: 0.6rem 0.8rem;
+      border-radius: 10px;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.8rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #020617;
+      color: #9ca3af;
+      text-align: center;
+      padding: 1.6rem 1rem 2rem;
+      font-size: 0.8rem;
+      border-top: 1px solid rgba(15, 23, 42, 0.9);
+    }
+
+    footer a {
+      color: #e5e7eb;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Top bar / nav -->
+    <div class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-logo">AJ</div>
+          <div>AJ Air Systems</div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-text">
+            <div class="pill">24/7 Emergency Service</div>
+            <div>Same-day AC repair &amp; HVAC service.</div>
+          </div>
+          <a class="phone-link" href="tel:+15555551234">
+            <span>📞</span>
+            <span><strong>(555) 555-1234</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero -->
+      <header class="hero" id="top">
+        <div class="hero-left">
+          <div class="hero-kicker">
+            <span class="hero-kicker-dot"></span>
+            <span>Fast, honest &amp; reliable HVAC</span>
+          </div>
+          <h1>
+             Keep your home <span>cool &amp; comfortable</span> all year
+          </h1>
+          <p class="sub">
+            AJ Air Systems provides expert AC repair, HVAC installation, and preventative maintenance
+            so you can relax in comfort—without surprise breakdowns.
+          </p>
+
+          <div class="hero-highlights">
+            <div class="hero-highlight">
+              <div class="hero-highlight-badge">10+</div>
+              <div>Years serving local homeowners &amp; businesses</div>
+            </div>
+            <div class="hero-highlight">
+              <div class="hero-highlight-badge">4.9★</div>
+              <div>Average customer rating across major platforms</div>
+            </div>
+            <div class="hero-highlight">
+              <div class="hero-highlight-badge">24/7</div>
+              <div>Emergency service when your system quits</div>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary">
+              Request Service
+              <span>→</span>
+            </a>
+            <a href="tel:+15555551234" class="btn btn-secondary">
+              Call Now
+            </a>
+            <div class="hero-note">
+              No-pressure quotes. Honest, upfront pricing every time.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-panel" aria-hidden="true">
+            <div class="hero-panel-header">
+              <div class="hero-panel-title">Today&apos;s Snapshot</div>
+              <div class="hero-panel-sub">Real homes we&apos;re helping stay comfortable.</div>
+            </div>
+            <div class="hero-panel-stats">
+              <div class="hero-panel-stat">
+                <strong>7</strong>
+                <span>Service calls booked this morning</span>
+              </div>
+              <div class="hero-panel-stat">
+                <strong>2 hrs</strong>
+                <span>Average response time</span>
+              </div>
+              <div class="hero-panel-stat">
+                <strong>98%</strong>
+                <span>Fixed on the first visit</span>
+              </div>
+            </div>
+            <div class="hero-panel-foot">
+              <div class="hero-panel-dot"></div>
+              <div>
+                <strong>Next available same-day slot:</strong>
+                <div>Today between 2pm–4pm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Services -->
+      <section id="services" class="section">
+        <div class="section-header">
+          <div class="section-kicker">Services</div>
+          <h2 class="section-title">Full-service HVAC for every season</h2>
+          <p class="section-sub">
+            From emergency AC repair to new system installation, AJ Air Systems keeps your home or business
+            comfortable and energy efficient.
+          </p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>AC Repair</h3>
+            <p>
+              Fast troubleshooting and expert repairs to restore your comfort quickly. We service
+              all major brands and models.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🏡</div>
+            <h3>HVAC Installation</h3>
+            <p>
+              Professional installation of energy-efficient AC and heating systems tailored to your home
+              and budget.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">📅</div>
+            <h3>Preventative Maintenance</h3>
+            <p>
+              Routine tune-ups that reduce breakdowns, lower utility bills, and extend the life of your equipment.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🌬️</div>
+            <h3>Indoor Air Quality</h3>
+            <p>
+              Air purifiers, filters, and ductwork solutions to help reduce allergens and improve the air you breathe.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why choose / testimonials -->
+      <section class="section" id="why">
+        <div class="section-header">
+          <div class="section-kicker">Why Choose Us</div>
+          <h2 class="section-title">Service you can feel good about</h2>
+          <p class="section-sub">
+            We believe in clear communication, honest pricing, and taking the time to do the job right
+            the first time.
+          </p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="check">✓</div>
+            <div>Licensed &amp; highly trained technicians</div>
+          </div>
+          <div class="card">
+            <div class="check">✓</div>
+            <div>Honest, upfront pricing—no surprise add-ons</div>
+          </div>
+          <div class="card">
+            <div class="check">✓</div>
+            <div>Fast response times &amp; 24/7 emergency service</div>
+          </div>
+          <div class="card">
+            <div class="check">✓</div>
+            <div>Customer satisfaction guaranteed on every job</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials & Service areas / FAQ -->
+      <section class="section" id="testimonials">
+        <div class="two-column">
+          <!-- Testimonials -->
+          <div>
+            <div class="section-header" style="text-align:left; margin-bottom:1.2rem;">
+              <div class="section-kicker">Reviews</div>
+              <h2 class="section-title" style="font-size:1.4rem;">What our customers say</h2>
+            </div>
+
+            <div class="grid">
+              <div class="card">
+                <div class="stars">★★★★★</div>
+                <div class="quote">
+                  &quot;Our AC stopped working on the hottest day of the year. AJ Air Systems showed up the same
+                  afternoon and had it up and running in under an hour.&quot;
+                </div>
+                <div class="customer">Emily R. <span>• Homeowner</span></div>
+              </div>
+
+              <div class="card">
+                <div class="stars">★★★★★</div>
+                <div class="quote">
+                  &quot;They were honest about what needed to be replaced and what didn&apos;t. The new system is quieter,
+                  more efficient, and our bill went down.&quot;
+                </div>
+                <div class="customer">Marcus D. <span>• Small business owner</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Areas + FAQ -->
+          <div>
+            <div class="card" style="margin-bottom:1.3rem;">
+              <h3>Service Areas</h3>
+              <p style="font-size:0.9rem; color:var(--muted); margin-top:0.2rem;">
+                Proudly serving homes and businesses in:
+              </p>
+              <ul class="areas-list">
+                <li>Springfield</li>
+                <li>Riverton</li>
+                <li>Lakeview</li>
+                <li>North Hills</li>
+                <li>Brookside</li>
+                <li>Westfield</li>
+              </ul>
+              <p style="font-size:0.8rem; color:var(--muted); margin-top:0.7rem;">
+                Not sure if you&apos;re in our area? Call us and we&apos;ll let you know in seconds.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Frequently Asked Questions</h3>
+              <div class="faq-item">
+                <div class="faq-q">Do you offer same-day appointments?</div>
+                <div class="faq-a">
+                  Yes. We keep openings for emergency calls and will always do our best to see you the same day.
+                </div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-q">What brands do you service?</div>
+                <div class="faq-a">
+                  We service all major brands and models of AC and HVAC equipment. If you&apos;re unsure, just mention
+                  your brand when you contact us.
+                </div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-q">Do you offer maintenance plans?</div>
+                <div class="faq-a">
+                  Absolutely. Regular tune-ups help avoid costly breakdowns and keep your system running efficiently.
+                  Ask about our yearly maintenance plans.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / CTA -->
+      <section id="contact">
+        <div class="cta-wrap">
+          <div class="cta-inner">
+            <div class="cta-header">
+              <h2>Ready to get comfortable again?</h2>
+              <p>
+                Tell us what&apos;s going on with your system and we&apos;ll reach out to confirm a time.
+                For emergencies, please call us directly.
+              </p>
+              <div class="cta-details">
+                <div>
+                  <div class="cta-detail-label">Phone</div>
+                  <div class="cta-detail-value">
+                    <a href="tel:+15555551234">(555) 555-1234</a>
+                  </div>
+                </div>
+                <div>
+                  <div class="cta-detail-label">Hours</div>
+                  <div class="cta-detail-value">Mon–Sat 7am–7pm • 24/7 emergency</div>
+                </div>
+                <div>
+                  <div class="cta-detail-label">Email</div>
+                  <div class="cta-detail-value">
+                    <a href="mailto:service@ajairsystems.com">service@ajairsystems.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form id="service-form">
+              <div class="field-group">
+                <label for="name">Your Name *</label>
+                <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+              </div>
+
+              <div class="field-group">
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="field-group">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="(555) 555-1234" />
+              </div>
+
+              <div class="field-group">
+                <label for="details">How can we help?</label>
+                <textarea id="details" name="details" rows="4" placeholder="Tell us about your AC or HVAC issue..."></textarea>
+              </div>
+
+              <button type="submit">
+                Submit Request
+                <span>→</span>
+              </button>
+
+              <div class="form-note">
+                This form is for demo purposes only. Connect it to your booking or email system to start receiving requests.
+              </div>
+
+              <div class="form-success" id="form-success">
+                Thank you! Your request has been recorded. We&apos;ll be in touch shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 AJ Air Systems. All rights reserved.</p>
+      <p>
+        Website by <a href="#top">AJ Air Systems</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    // Simple front-end handler for the contact form
+    const form = document.getElementById("service-form");
+    const success = document.getElementById("form-success");
+
+    if (form) {
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        // In production, send data via fetch() or a form handler here.
+        form.reset();
+        success.style.display = "block";
+        success.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
+  </script>
+</body>
+</html>
